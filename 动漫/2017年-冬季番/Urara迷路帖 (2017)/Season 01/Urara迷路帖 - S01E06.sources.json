@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "7af338de99b4",
+  "title": "Urara迷路帖",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-冬季番/Urara迷路帖 (2017)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "URARA迷路帖 第6话 恋爱与追踪 偶尔的乖乖",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-02-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep100143",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1473000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 100143,
+        "cid": 14282092,
+        "bvid": "BV1Kx41127Lv",
+        "season_id": 5776,
+        "title": "6",
+        "long_title": "恋爱与追踪 偶尔的乖乖",
+        "duration_ms": 1473000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

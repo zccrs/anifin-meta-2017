@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "23fd1221a666",
+  "title": "快盗天使BREAK",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-春季番/快盗天使BREAK (2017)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "快盗天使 BREAK 第5话 互帮互助！冲绳休学旅行",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-05-08",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep105242",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1421000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 105242,
+        "cid": 19911361,
+        "bvid": "BV1Wx411q7Ch",
+        "season_id": 5955,
+        "title": "5",
+        "long_title": "互帮互助！冲绳休学旅行",
+        "duration_ms": 1421000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
