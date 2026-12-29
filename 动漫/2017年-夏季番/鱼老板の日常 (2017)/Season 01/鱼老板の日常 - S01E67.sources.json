@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "9fb72de47154",
+  "title": "鱼老板的日常",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/鱼老板の日常 (2017)",
+  "season": 1,
+  "episode": 67,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深夜渔堂—鱼老板の日常 第67话 你忍一个试试？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1fs411T7Kr",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "鱼大叔和朋友们",
+        "play": 10846,
+        "duration_ms": 89000
+      },
+      "episode": 67,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 67,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1fs411T7Kr",
+        "title": "深夜渔堂—鱼老板の日常 第67话 你忍一个试试？",
+        "long_title": "",
+        "duration_ms": 89000,
+        "author": "鱼大叔和朋友们",
+        "play": 10846
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

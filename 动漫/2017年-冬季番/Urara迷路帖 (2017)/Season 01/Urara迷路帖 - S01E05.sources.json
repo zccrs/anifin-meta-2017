@@ -40,6 +40,39 @@
         "long_title": "新娘与神明 偶尔的鼓掌",
         "duration_ms": 1470760
       }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Urara迷路帖 第5话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1WRdUYdEfA",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "哈姆-斯太",
+        "play": 3471,
+        "duration_ms": 1292000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1WRdUYdEfA",
+        "title": "Urara迷路帖 第5话",
+        "long_title": "",
+        "duration_ms": 1292000,
+        "author": "哈姆-斯太",
+        "play": 3471
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "2d63851c7f63",
+  "title": "王室教师海涅",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-春季番/王室教师海涅 (2017)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4月/英配/720P】王室教师海涅10-12",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Rx411W7Kt",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "假裝不知道我是誰",
+        "play": 3221,
+        "duration_ms": 2851000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Rx411W7Kt",
+        "title": "【4月/英配/720P】王室教师海涅10-12",
+        "long_title": "",
+        "duration_ms": 2851000,
+        "author": "假裝不知道我是誰",
+        "play": 3221
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

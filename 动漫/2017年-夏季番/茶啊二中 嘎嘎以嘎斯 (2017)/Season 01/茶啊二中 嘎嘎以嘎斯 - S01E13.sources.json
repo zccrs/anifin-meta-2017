@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "a0ef3a97ad9a",
+  "title": "茶啊二中 嘎嘎以嘎斯",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/茶啊二中 嘎嘎以嘎斯 (2017)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "茶啊二中 嘎嘎以嘎斯 第13话 打客服却找不到人工服务，这大概就是世界上最遥远的距离了",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-11-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep118757",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 97192
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 118757,
+        "cid": 26622745,
+        "bvid": "BV1Fx411L7qb",
+        "season_id": 6404,
+        "title": "13",
+        "long_title": "打客服却找不到人工服务，这大概就是世界上最遥远的距离了",
+        "duration_ms": 97192
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

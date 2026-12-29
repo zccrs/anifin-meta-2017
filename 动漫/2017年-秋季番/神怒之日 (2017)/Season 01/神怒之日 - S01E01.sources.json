@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "9f442d2a3d94",
+  "title": "神怒之日",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-秋季番/神怒之日 (2017)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Dies irae 广播 第01回",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ux41137DH",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "Aphrodite蕾",
+        "play": 583,
+        "duration_ms": 4569000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ux41137DH",
+        "title": "Dies irae 广播 第01回",
+        "long_title": "",
+        "duration_ms": 4569000,
+        "author": "Aphrodite蕾",
+        "play": 583
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "a1e835fc8307",
+  "title": "点心世界",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-春季番/The SNACK WORLD (2017)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4月/生肉】The Snack World 01",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV15x411D7LJ",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "不好不败",
+        "play": 2301,
+        "duration_ms": 1406000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV15x411D7LJ",
+        "title": "【4月/生肉】The Snack World 01",
+        "long_title": "",
+        "duration_ms": 1406000,
+        "author": "不好不败",
+        "play": 2301
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

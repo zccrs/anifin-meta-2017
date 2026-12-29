@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "a0ef3a97ad9a",
+  "title": "茶啊二中 嘎嘎以嘎斯",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/茶啊二中 嘎嘎以嘎斯 (2017)",
+  "season": 1,
+  "episode": 16,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "茶啊二中 嘎嘎以嘎斯 第16话 要不你上讲台前面瞅瞅来，在下面干点啥都瞅的真亮的！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2019-01-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep260595",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 122771
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 260595,
+        "cid": 32878388,
+        "bvid": "BV1cW411t7WJ",
+        "season_id": 6404,
+        "title": "16",
+        "long_title": "要不你上讲台前面瞅瞅来，在下面干点啥都瞅的真亮的！",
+        "duration_ms": 122771
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

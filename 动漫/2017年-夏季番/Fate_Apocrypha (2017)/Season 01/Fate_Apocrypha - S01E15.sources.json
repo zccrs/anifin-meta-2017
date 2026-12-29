@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "b5f6824daee9",
+  "title": "Fate/Apocrypha 命运外典",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/Fate_Apocrypha (2017)",
+  "season": 1,
+  "episode": 15,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Fate/Apocrypha 广播 图里法斯！第15回(嘉宾:内山昂辉)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ix41137zP",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "Aphrodite蕾",
+        "play": 5165,
+        "duration_ms": 2116000
+      },
+      "episode": 15,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 15,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ix41137zP",
+        "title": "Fate/Apocrypha 广播 图里法斯！第15回(嘉宾:内山昂辉)",
+        "long_title": "",
+        "duration_ms": 2116000,
+        "author": "Aphrodite蕾",
+        "play": 5165
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

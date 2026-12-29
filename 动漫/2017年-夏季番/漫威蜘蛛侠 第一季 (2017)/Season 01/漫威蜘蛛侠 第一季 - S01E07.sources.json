@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "b4118ba8c5eb",
+  "title": "漫威蜘蛛侠 第一季",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/漫威蜘蛛侠 第一季 (2017)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【漫威蜘蛛侠】E7 面罩 & 值得纪念的一天",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Py2Kz8E9n",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "98年的L",
+        "play": 27,
+        "duration_ms": 3753000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Py2Kz8E9n",
+        "title": "【漫威蜘蛛侠】E7 面罩 & 值得纪念的一天",
+        "long_title": "",
+        "duration_ms": 3753000,
+        "author": "98年的L",
+        "play": 27
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

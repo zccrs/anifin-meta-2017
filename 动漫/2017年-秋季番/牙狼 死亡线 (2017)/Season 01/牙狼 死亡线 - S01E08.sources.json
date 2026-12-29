@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "3db9404cdd1f",
+  "title": "牙狼 死亡线",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-秋季番/牙狼 死亡线 (2017)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "牙狼VL / 牙狼 -VANISHING LINE- / 牙狼 死亡线 / 牙狼 消失线 日语听力 Episode 8",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1gB4y1B7iF",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "魔枪侠",
+        "play": 8285,
+        "duration_ms": 1458000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1gB4y1B7iF",
+        "title": "牙狼VL / 牙狼 -VANISHING LINE- / 牙狼 死亡线 / 牙狼 消失线 日语听力 Episode 8",
+        "long_title": "",
+        "duration_ms": 1458000,
+        "author": "魔枪侠",
+        "play": 8285
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

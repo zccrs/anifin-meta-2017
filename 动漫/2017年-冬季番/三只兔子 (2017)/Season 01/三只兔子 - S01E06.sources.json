@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "eb51b871a432",
+  "title": "三只兔子",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-冬季番/三只兔子 (2017)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "三只兔子 第6话 三只兔子 06",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-12-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep806705",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 115000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 806705,
+        "cid": 1374579998,
+        "bvid": "BV17K41187hq",
+        "season_id": 46966,
+        "title": "6",
+        "long_title": "三只兔子 06",
+        "duration_ms": 115000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

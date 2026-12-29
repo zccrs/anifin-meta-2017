@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "39e3ab2fe1d5",
+  "title": "马男波杰克4",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/马男波杰克4 (2017)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "马男波杰克解析熟肉 Bojack Horseman S03E04-Fish out of water [无所适从]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1BF411a7mi",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "作业腻？",
+        "play": 1263,
+        "duration_ms": 571000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1BF411a7mi",
+        "title": "马男波杰克解析熟肉 Bojack Horseman S03E04-Fish out of water [无所适从]",
+        "long_title": "",
+        "duration_ms": 571000,
+        "author": "作业腻？",
+        "play": 1263
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

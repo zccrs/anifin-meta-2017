@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "9a2e5fdb9c48",
+  "title": "嘀嗒传奇",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-秋季番/嘀嗒传奇 (2017)",
+  "season": 1,
+  "episode": 20,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "嘀嗒传奇 第20话 嘀嗒传奇 20",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-12-27",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep808895",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 813000
+      },
+      "episode": 20,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 20,
+        "ep_id": 808895,
+        "cid": 1358138626,
+        "bvid": "BV1gi4y1v7AW",
+        "season_id": 46893,
+        "title": "20",
+        "long_title": "嘀嗒传奇 20",
+        "duration_ms": 813000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

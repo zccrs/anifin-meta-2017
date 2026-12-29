@@ -40,6 +40,39 @@
         "long_title": "不能做的事和不知道的事 偶尔脱光光",
         "duration_ms": 1472000
       }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Urara迷路帖 第8话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1fkoJYNE5h",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "哈姆-斯太",
+        "play": 2338,
+        "duration_ms": 1283000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1fkoJYNE5h",
+        "title": "Urara迷路帖 第8话",
+        "long_title": "",
+        "duration_ms": 1283000,
+        "author": "哈姆-斯太",
+        "play": 2338
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

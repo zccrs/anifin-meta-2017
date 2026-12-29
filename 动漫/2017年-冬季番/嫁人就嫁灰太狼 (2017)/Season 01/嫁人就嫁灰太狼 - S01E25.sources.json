@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "9776f157e361",
+  "title": "嫁人就嫁灰太狼",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-冬季番/嫁人就嫁灰太狼 (2017)",
+  "season": 1,
+  "episode": 25,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "嫁人就嫁灰太狼 第25集 热饭记",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV14r4y1a7By",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "奇衡三三三三",
+        "play": 36438,
+        "duration_ms": 361000
+      },
+      "episode": 25,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 25,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV14r4y1a7By",
+        "title": "嫁人就嫁灰太狼 第25集 热饭记",
+        "long_title": "",
+        "duration_ms": 361000,
+        "author": "奇衡三三三三",
+        "play": 36438
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

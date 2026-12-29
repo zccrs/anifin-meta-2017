@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "a618c5f90cca",
+  "title": "噗利噗利奇!!",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-春季番/噗利噗利奇!! (2017)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "[日语中字]噗利噗利奇酱第4集：心跳加速！出门在外可是充满危险的哦！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV18WFuzZEvN",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "60秒足矣",
+        "play": 1101,
+        "duration_ms": 726000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV18WFuzZEvN",
+        "title": "[日语中字]噗利噗利奇酱第4集：心跳加速！出门在外可是充满危险的哦！",
+        "long_title": "",
+        "duration_ms": 726000,
+        "author": "60秒足矣",
+        "play": 1101
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "7d23512c7620",
+  "title": "未来卡搭档对战X",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-春季番/未来卡搭档对战X (2017)",
+  "season": 1,
+  "episode": 43,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【年番/生肉】未来卡搭档对战 X（巴兹） 第43话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1rW411e7dk",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "Tester-提斯特",
+        "play": 34841,
+        "duration_ms": 1600000
+      },
+      "episode": 43,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 43,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1rW411e7dk",
+        "title": "【年番/生肉】未来卡搭档对战 X（巴兹） 第43话",
+        "long_title": "",
+        "duration_ms": 1600000,
+        "author": "Tester-提斯特",
+        "play": 34841
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "9de7c649c2dd",
+  "title": "18if 梦境异闻录",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/18if (2017)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "3分钟随便剧透下《18if梦境异闻录》第2话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Ex411s71E",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "卧烟居士",
+        "play": 3231,
+        "duration_ms": 177000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Ex411s71E",
+        "title": "3分钟随便剧透下《18if梦境异闻录》第2话",
+        "long_title": "",
+        "duration_ms": 177000,
+        "author": "卧烟居士",
+        "play": 3231
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "b4118ba8c5eb",
+  "title": "漫威蜘蛛侠 第一季",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/漫威蜘蛛侠 第一季 (2017)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "手机玩漫威蜘蛛侠重置版黑猫DLC最高难度实况剧情-2",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV19V2uz7Exn",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "潮颵",
+        "play": 21,
+        "duration_ms": 1775000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV19V2uz7Exn",
+        "title": "手机玩漫威蜘蛛侠重置版黑猫DLC最高难度实况剧情-2",
+        "long_title": "",
+        "duration_ms": 1775000,
+        "author": "潮颵",
+        "play": 21
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

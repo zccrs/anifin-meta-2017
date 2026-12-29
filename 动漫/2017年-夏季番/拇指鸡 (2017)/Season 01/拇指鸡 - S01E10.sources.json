@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "64f1f806f6af",
+  "title": "拇指鸡",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/拇指鸡 (2017)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "拇指鸡 第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-09-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep114764",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 101182
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 114764,
+        "cid": 24128238,
+        "bvid": "BV1Bx411G7vm",
+        "season_id": 6390,
+        "title": "10",
+        "long_title": "",
+        "duration_ms": 101182
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

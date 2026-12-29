@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "2b93dd400e36",
+  "title": "超游世界",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-冬季番/超游世界 (2017)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "超游世界 日文版 第1话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-01-17",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep100729",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 789988
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 100729,
+        "cid": 13233114,
+        "bvid": "BV1zs411h7Pj",
+        "season_id": 5879,
+        "title": "1",
+        "long_title": "",
+        "duration_ms": 789988
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

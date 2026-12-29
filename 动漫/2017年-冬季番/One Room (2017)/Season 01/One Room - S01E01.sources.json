@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "c48bd2059d68",
+  "title": "一间房",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-冬季番/One Room (2017)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "One Room S02E01",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV17r421c7of",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "梁晓豪",
+        "play": 5666,
+        "duration_ms": 304000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV17r421c7of",
+        "title": "One Room S02E01",
+        "long_title": "",
+        "duration_ms": 304000,
+        "author": "梁晓豪",
+        "play": 5666
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

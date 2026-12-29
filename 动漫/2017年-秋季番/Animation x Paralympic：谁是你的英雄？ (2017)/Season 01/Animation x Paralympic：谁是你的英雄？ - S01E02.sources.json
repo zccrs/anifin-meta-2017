@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "14593fd079e7",
+  "title": "Animation x Paralympic：谁是你的英雄？",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-秋季番/Animation x Paralympic：谁是你的英雄？ (2017)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第2集：残奥田径 - Animation x Paralympic：谁是你的英雄？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1DE411K7t9",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "明明说事",
+        "play": 12230,
+        "duration_ms": 300000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1DE411K7t9",
+        "title": "第2集：残奥田径 - Animation x Paralympic：谁是你的英雄？",
+        "long_title": "",
+        "duration_ms": 300000,
+        "author": "明明说事",
+        "play": 12230
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

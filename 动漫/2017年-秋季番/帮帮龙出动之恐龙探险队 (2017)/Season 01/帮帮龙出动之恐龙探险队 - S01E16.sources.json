@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "696e9b3d0260",
+  "title": "帮帮龙出动之恐龙探险队",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-秋季番/帮帮龙出动之恐龙探险队 (2017)",
+  "season": 1,
+  "episode": 16,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "帮帮龙出动之传说中的龙王 第16集 最后的对决",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vM4y1w7gb",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "乐淘动漫Lotta",
+        "play": 51357,
+        "duration_ms": 350000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vM4y1w7gb",
+        "title": "帮帮龙出动之传说中的龙王 第16集 最后的对决",
+        "long_title": "",
+        "duration_ms": 350000,
+        "author": "乐淘动漫Lotta",
+        "play": 51357
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

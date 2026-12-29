@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "f7ec407bf30e",
+  "title": "迷你幼女战记",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-冬季番/迷你幼女战记 (2017)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【动画更新】《迷你幼女战记2》第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ULhb6CEn8",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "Somnium_Limen梦阈限",
+        "play": 12304,
+        "duration_ms": 91000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ULhb6CEn8",
+        "title": "【动画更新】《迷你幼女战记2》第12话",
+        "long_title": "",
+        "duration_ms": 91000,
+        "author": "Somnium_Limen梦阈限",
+        "play": 12304
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

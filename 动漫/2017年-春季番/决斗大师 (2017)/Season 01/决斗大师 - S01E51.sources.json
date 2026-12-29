@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "dd183d945e1d",
+  "title": "决斗大师",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-春季番/决斗大师 (2017)",
+  "season": 1,
+  "episode": 51,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "决斗大师Victory V 第51话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-09-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep248159",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 775145
+      },
+      "episode": 51,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 51,
+        "ep_id": 248159,
+        "cid": 53765883,
+        "bvid": "BV1eF411h7bG",
+        "season_id": 25564,
+        "title": "51",
+        "long_title": "",
+        "duration_ms": 775145
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

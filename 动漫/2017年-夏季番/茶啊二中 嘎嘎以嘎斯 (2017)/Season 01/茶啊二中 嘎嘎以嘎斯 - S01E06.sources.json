@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "a0ef3a97ad9a",
+  "title": "茶啊二中 嘎嘎以嘎斯",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/茶啊二中 嘎嘎以嘎斯 (2017)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "茶啊二中 嘎嘎以嘎斯 第6话 KTV里这几种人最讨厌，你中枪了吗",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-08-08",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep114317",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 102696
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 114317,
+        "cid": 21510179,
+        "bvid": "BV1yx411p7Kp",
+        "season_id": 6404,
+        "title": "6",
+        "long_title": "KTV里这几种人最讨厌，你中枪了吗",
+        "duration_ms": 102696
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

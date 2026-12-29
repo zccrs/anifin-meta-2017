@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "1a3536afa0fa",
+  "title": "Just Because!（只想说声喜欢你）",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-秋季番/Just Because! (2017)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "[DMG][Just Because!][07][720P][GB]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1CUrnBvE5g",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "在哀其不幸",
+        "play": 2521,
+        "duration_ms": 1441000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1CUrnBvE5g",
+        "title": "[DMG][Just Because!][07][720P][GB]",
+        "long_title": "",
+        "duration_ms": 1441000,
+        "author": "在哀其不幸",
+        "play": 2521
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

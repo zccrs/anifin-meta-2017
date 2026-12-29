@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "827599c74732",
+  "title": "麟&犀×AI韵律♪",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/麟&犀×AI韵律♪ (2017)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【麟犀AI韵律】第8集：月圆之夜，愿麟犀永不完结",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ex411g7V4",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "Tacitly_麟犀",
+        "play": 9909,
+        "duration_ms": 2708000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ex411g7V4",
+        "title": "【麟犀AI韵律】第8集：月圆之夜，愿麟犀永不完结",
+        "long_title": "",
+        "duration_ms": 2708000,
+        "author": "Tacitly_麟犀",
+        "play": 9909
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

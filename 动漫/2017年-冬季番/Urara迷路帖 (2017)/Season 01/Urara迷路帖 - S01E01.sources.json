@@ -40,6 +40,39 @@
         "long_title": "少女与占卜、偶尔的露肚皮",
         "duration_ms": 1473000
       }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Urara迷路帖 第1话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1pzq3YiEvN",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "哈姆-斯太",
+        "play": 12971,
+        "duration_ms": 3258000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1pzq3YiEvN",
+        "title": "Urara迷路帖 第1话",
+        "long_title": "",
+        "duration_ms": 3258000,
+        "author": "哈姆-斯太",
+        "play": 12971
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

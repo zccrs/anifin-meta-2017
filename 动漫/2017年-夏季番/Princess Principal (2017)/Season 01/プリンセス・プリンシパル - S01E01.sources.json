@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "64d8d1eb2d4e",
+  "title": "公主准则",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/Princess Principal (2017)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "公主准则  第二章-1",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1NsHheCE4s",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "深海廿愚",
+        "play": 1521,
+        "duration_ms": 1089000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1NsHheCE4s",
+        "title": "公主准则  第二章-1",
+        "long_title": "",
+        "duration_ms": 1089000,
+        "author": "深海廿愚",
+        "play": 1521
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

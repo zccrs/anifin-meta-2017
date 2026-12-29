@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "0480c9424571",
+  "title": "捏造陷阱 -NTR-",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/捏造陷阱 -NTR- (2017)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『捏造陷阱 -NTR-』第2话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1CV1fzqEgJ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "爱吃鸡腿哦ovo",
+        "play": 22,
+        "duration_ms": 889000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1CV1fzqEgJ",
+        "title": "『捏造陷阱 -NTR-』第2话",
+        "long_title": "",
+        "duration_ms": 889000,
+        "author": "爱吃鸡腿哦ovo",
+        "play": 22
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "a0ef3a97ad9a",
+  "title": "茶啊二中 嘎嘎以嘎斯",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/茶啊二中 嘎嘎以嘎斯 (2017)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "茶啊二中 嘎嘎以嘎斯 第1话 搞笑又套路的东北老师告诉你：证明三角形全等用意念...",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-07-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep114312",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 130366
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 114312,
+        "cid": 19458735,
+        "bvid": "BV1Mx411r7up",
+        "season_id": 6404,
+        "title": "1",
+        "long_title": "搞笑又套路的东北老师告诉你：证明三角形全等用意念...",
+        "duration_ms": 130366
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

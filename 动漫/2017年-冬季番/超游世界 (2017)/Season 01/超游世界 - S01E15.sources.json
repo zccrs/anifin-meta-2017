@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "2b93dd400e36",
+  "title": "超游世界",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-冬季番/超游世界 (2017)",
+  "season": 1,
+  "episode": 15,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "超游世界 日文版 第15话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-05-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep105245",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 818277
+      },
+      "episode": 15,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 15,
+        "ep_id": 105245,
+        "cid": 17217829,
+        "bvid": "BV1mx411m7U2",
+        "season_id": 5879,
+        "title": "15",
+        "long_title": "",
+        "duration_ms": 818277
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
