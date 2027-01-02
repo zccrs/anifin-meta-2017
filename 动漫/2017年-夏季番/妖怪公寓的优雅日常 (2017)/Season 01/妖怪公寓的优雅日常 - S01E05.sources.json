@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "0f9f2e408c14",
+  "title": "妖怪公寓的优雅日常",
+  "year": "2017",
+  "tmdb": "",
+  "path": "动漫/2017年-夏季番/妖怪公寓的优雅日常 (2017)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "妖怪アパートの幽雅な日常 / Youkai Apato no Yuuga na Nichijou – E05 RAW [720p/MKV]",
+      "magnet": "magnet:?xt=urn:btih:92b0bbe819920279781b2f1f09d9152a759267fc&dn=%E5%A6%96%E6%80%AA%E3%82%A2%E3%83%91%E3%83%BC%E3%83%88%E3%81%AE%E5%B9%BD%E9%9B%85%E3%81%AA%E6%97%A5%E5%B8%B8%20/%20Youkai%20Apato%20no%20Yuuga%20na%20Nichijou%20%E2%80%93%20E05%20RAW%20%5B720p/MKV%5D",
+      "infohash": "92b0bbe819920279781b2f1f09d9152a759267fc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 31 Jul 2017 20:49:35 -0000",
+      "page_url": "https://nyaa.si/download/944723.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[171108] TVアニメ「妖怪アパートの幽雅な日常」OP2テーマ「始まりのカレッジ」／Wi-Fi-5 [320K]",
+      "magnet": "magnet:?xt=urn:btih:2ZSZLNOEMXZJK5UQYZYINWGEZ4ALOSPD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 11 Nov 2017 16:52:07 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/474798_171108_TV_OP2_Wi-Fi-5_320K.html",
+      "score": 0,
+      "quality": {
+        "group": "171108"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
